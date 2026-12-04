@@ -1678,6 +1678,19 @@ export const lamps = [
 		},
 
 		{
+			id: 0,
+			title: "Taskmaster Polska",
+			year: 2026,
+			alt: "Adam Woronowicz sits at a desk and reads a document. Behind him is a green bankers lamp.",
+			src: "/assets/TV/Taskmaster Polska (2026) [1].png",
+            medium: "tv",
+			season: 1,
+			episode: 1,
+			episodeTitle: "Losowaczka Emocji (Emotion Randomiser)",
+			submittedBy: "Rhys",
+		},
+
+		{
 			id: 423498572345,
 			title: "The Simpsons",
 			year: 1989,
@@ -1985,6 +1998,17 @@ export const lamps = [
 			src: "/assets/Games/Dispatch (2025) [3].jpg",
             medium: "game",
 			level: "Chapter 6",
+			submittedBy: "Kat",
+		},
+
+		{
+			id: 0,
+			title: "Gabriel Knight: Sins of the Father®",
+			year: 1993,
+			alt: "A pixel art adventure game. Gabriel faces the camera in a cluttered bookstore. Grace sits at a desk lit by a green bankers lamp.",
+			src: "/assets/Games/Gabriel Knight Sins of the Father® (1993) [1].jpg",
+            medium: "game",
+			level: "Steam Page",
 			submittedBy: "Kat",
 		},
 

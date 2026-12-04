@@ -1,25 +1,21 @@
-import React, { useEffect, useRef } from 'react';
+function PosterLink({poster, medium}) {
+    let genID = Math.random().toString(16).slice(2);
 
-function PosterLink({movie}) {
-    const ref = useRef(null);
-    let medium = movie.medium
-    switch(movie.medium) {
-        case "movie":
-            medium = "movies";
-            break
-        case "game":
-            medium = "games";
-            break
-        default: 
-            medium = movie.medium
+    function handleClick() {
+        switch (medium) {
+            case "movie":
+                window.location.replace('/movies/'+poster.title+" ("+poster.year+")");
+            case "game":
+                window.location.replace('/games/'+poster.title+" ("+poster.year+")");
+            case "tv":
+                window.location.replace('/tv/'+poster.title+" ("+poster.year+")");
+        }
     }
 
-    useEffect(() => {
-        function displayInfo(id) {
+    function displayInfo(id) {
             let posterID = "poster-"+id
             let poster = document.getElementById(posterID)
             poster.style.filter = "brightness(35%)";
-
             let containerID = "poster-container-" + id;
             let infoID = "infoCo-"+ id;
             const container = document.getElementById(containerID);
@@ -27,7 +23,7 @@ function PosterLink({movie}) {
             info.style.opacity = 1.0
         };
 
-        function unDisplayInfo(id) {
+    function unDisplayInfo(id) {
             let posterID = "poster-"+id
             let poster = document.getElementById(posterID)
             poster.style.filter = "brightness(100%)";
@@ -36,44 +32,29 @@ function PosterLink({movie}) {
             info.style.opacity = 0.0
         };
 
-        const handleClick = event => {
-            window.location.replace('/'+medium+'/'+movie.title+" ("+movie.year+")");
-        };
-        const handleHover = event => {
-            displayInfo(movie.id)
-        };
-        const handleUnhover = event => {
-            unDisplayInfo(movie.id)
-        };
+    function handleHover() {
+        displayInfo(genID)
+    }
 
-
-        const element = ref.current;
-
-        element.addEventListener('click', handleClick);
-        element.addEventListener('mouseover', handleHover);
-        element.addEventListener('mouseout', handleUnhover);
-
-        return () => {
-        element.removeEventListener('click', handleClick);
-        element.removeEventListener('mouseover', handleHover);
-        element.removeEventListener('mouseout', handleUnhover);
-        };
-    }, []);
-
+    function handleUnhover() {
+        unDisplayInfo(genID)
+    }
 
         return (
-            <div className="posterContainer">
-                <img ref={ref}
-                className="poster" 
-                key={movie.id} 
-                id={"poster-"+movie.id} 
-                src={movie.src} 
-                alt={movie.title + " " + movie.year}
-                      />
-                <div ref={ref} className="infoContainer" id={"infoCo-"+movie.id}>
-                    <p className="mediaTitle">{movie.title}</p>
-                    <p className="mediaYear">{"("+movie.year+")"}</p>
-                </div>
+            <div className="posterContainer"
+                onClick={handleClick}
+                onMouseEnter={handleHover}
+                onMouseLeave={handleUnhover}>
+                    <img
+                    className="poster"
+                    id={"poster-"+genID} 
+                    src={poster.src} 
+                    alt={poster.title + " " + poster.year}
+                        />
+                    <div className="infoContainer" id={"infoCo-"+genID}>
+                        <p className="mediaTitle">{poster.title}</p>
+                        <p className="mediaYear">{"("+poster.year+")"}</p>
+                    </div>
             </div>
     );
     

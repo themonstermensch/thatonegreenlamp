@@ -1,0 +1,41 @@
+.pageNavContainer {
+    display: flex;
+    align-self: center;
+    width: 94%;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    margin-left: 3%;
+    margin-right: 3%;
+
+}
+
+.centerNav {
+    width: 80%;
+}
+
+.navButtonContainer {
+    display: flex;
+    justify-content: center;
+    width: 10%;
+}
+
+.navArrow {
+    font-size: 3vw;
+    text-align: center;
+    background: none;
+    color: rgb(27, 69, 63);
+    box-shadow: none;
+    border: none;
+    margin-left: 3vw;
+    margin-right: 3vw;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.navArrow:hover {
+    color: rgb(37, 125, 70);
+}
+
+
+
