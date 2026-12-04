@@ -298,6 +298,13 @@ export const allPosters = [
 		},
 
 		{
+			title: "Community",
+			year: 2009,
+			src: "https://artworks.thetvdb.com/banners/posters/94571-8.jpg",
+            medium: "tv",
+		},
+
+		{
 			title: "DuckTales",
 			year: 2017,
 			src: "https://artworks.thetvdb.com/banners/posters/330134-3.jpg",
