@@ -2,7 +2,7 @@ import {allPosters} from './posters.js'
 import './posters.css'
 import PosterLink from './posterLink.jsx'
 import PosterBanner from "./PosterBanner.jsx"
-import PosterNavBar from "./PosterNavBar.jsx"
+import PosterNavBar from "./posterNavBar.jsx"
 import './pagenavstyles.css'
 
 import {useRef, useEffect, useState} from 'react';
