@@ -26,6 +26,7 @@ function PosterPage({medium}) {
             filteredPosters = allPosters.filter((poster) => poster.medium == medium)
           }
 
+          /* Alphabetical name sort excluding "A " and "The " */
           filteredPosters = filteredPosters.sort((a, b) => trimName(a.title).localeCompare(trimName(b.title)))
           
           filteredPosters.map(poster => {

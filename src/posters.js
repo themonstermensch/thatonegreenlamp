@@ -147,6 +147,13 @@ export const allPosters = [
 		}, 
 
 		{
+			title: "Legally Blonde",
+			year: 2001,
+			src: "https://image.tmdb.org/t/p/original/9ohlMrJHQqKhfUKh7Zr3JQqHNLZ.jpg",
+            medium: "movie"
+		}, 
+
+		{
 			title: "The Life Aquatic with Steve Zissou",
 			year: 2004,
 			src: "https://media.themoviedb.org/t/p/w440_and_h660_face/qZoFLNBC78jzboWeDH6Ha0qavF2.jpgs",
@@ -185,6 +192,13 @@ export const allPosters = [
 			title: "Monsters University",
 			year: 2013,
 			src: "https://media.themoviedb.org/t/p/w440_and_h660_face/y7thwJ7z5Bplv6vwl6RI0yteaDD.jpg",
+            medium: "movie"
+		},
+
+		{
+			title: "My Cousin Vinny",
+			year: 1992,
+			src: "https://image.tmdb.org/t/p/original/h7p94XvqbQq9rDV94pFjwtyTyJQ.jpg",
             medium: "movie"
 		},
 

@@ -15,11 +15,15 @@ function PosterNavBar({allPosters, medium, page, setPage}) {
             }
         
             function moveRight() {
-                setPage({current: page.current +1, perPage: page.perPage})
+                if((page.current + 1) * page.perPage < filteredPosters.length) {
+                    setPage({current: page.current +1, perPage: page.perPage})
+                }
             }
 
             function moveLeft() {
-                setPage({current: page.current -1, perPage: page.perPage})
+                if(page.current != 0) {
+                    setPage({current: page.current -1, perPage: page.perPage})
+                }
             }
 
             
