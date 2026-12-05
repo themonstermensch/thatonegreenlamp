@@ -49,6 +49,13 @@ export const allPosters = [
 		}, 
 
 		{
+			title: "The Day the Earth Blew Up: A Looney Tunes Movie",
+			year: 2024,
+			src: "https://image.tmdb.org/t/p/original/c5uZVCdaBqpGCC5Vn3MLPuje8Dn.jpg",
+            medium: "movie"
+		}, 
+
+		{
 			title: "D.E.B.S.",
 			year: 2004,
 			src: "https://image.tmdb.org/t/p/original/68BfXrFQPHg9iBWJVgp5R48gTix.jpg",

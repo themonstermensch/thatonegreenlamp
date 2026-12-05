@@ -93,7 +93,6 @@ export const lamps = [
 			alt: "A black and white shot. Wilbur (Lou Costello) lies on an operating table, looking panicked, as the Wolfman (Lon Chaney Jr.) pushes it forward. Behind them is a curved bankers lamp on some machinery.",
 			src: "/assets/Movies/Bud Abbott and Lou Costello Meet Frankenstein (1948) [1].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
@@ -104,7 +103,6 @@ export const lamps = [
 			alt: "Eddie (Paul Newman) sits on a barstool next to an open magazine with a green bankers lamp on the page.",
 			src: "/assets/Movies/The Color of Money (1986) [1].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
@@ -115,7 +113,6 @@ export const lamps = [
 			alt: "A CRT TV sits in a dark and cluttered room. Kevin (Will Forte) is on TV in a law office with a green bankers lamp.",
 			src: "/assets/Movies/Coyote vs. Acme (2026).png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
@@ -126,8 +123,25 @@ export const lamps = [
 			alt: "A silhouette stands alone in a backlit room. A lit green bankers lamp sits on a desk against the wall.",
 			src: "/assets/Movies/The Cycle (2026) [1].png",
             medium: "movie",
-			
 			submittedBy: "Rhys",
+		},
+
+		{
+			id: 0,
+			title: "The Day the Earth Blew Up: A Looney Tunes Movie",
+			year: 2024,
+			alt: "An astronomer in a labcoat sips from a mug reading a book. A lit green bankers lamp sits on the desk in front of them.",
+			src: "/assets/Movies/The Day the Earth Blew Up A Looney Tunes Movie (2024) [1].png",
+            medium: "movie",
+			submittedBy: "Kat",
+		}, {
+			id: 1,
+			title: "The Day the Earth Blew Up: A Looney Tunes Movie",
+			year: 2024,
+			alt: "An astronomer in a labcoat looks toward a blaring red alarm. A lit green bankers lamp sits on the desk in front of them.",
+			src: "/assets/Movies/The Day the Earth Blew Up A Looney Tunes Movie (2024) [2].png",
+            medium: "movie",
+			submittedBy: "Kat",
 		},
 
 
@@ -138,7 +152,6 @@ export const lamps = [
 			alt: "Dominique (Devon Aoki) and Janet (Jill Ritchie) in schoolgirl uniforms with pistols with a bankers lamp between them.",
 			src: "/assets/Movies/D.E.B.S. (2004) [2].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 1,
@@ -147,7 +160,6 @@ export const lamps = [
 			alt: "Amy (Sara Foster) looking stunned with some bankers lamps and paperwork behind her.",
 			src: "/assets/Movies/D.E.B.S. (2004) [3].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 2,
@@ -156,7 +168,6 @@ export const lamps = [
 			alt: "Amy (Sara Foster) looking ready to kiss Lucy (Jordana Brewster) with a bankers lamp sitting behind her.",
 			src: "/assets/Movies/D.E.B.S. (2004) [4].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
@@ -167,7 +178,6 @@ export const lamps = [
 			alt: "Black and white shot of Walter (Fred MacMurray) standing in a doorway, looking back at a desk with a bankers lamp.",
 			src: "/assets/Movies/Double Indemnity (1944) [1].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 1,
@@ -176,7 +186,6 @@ export const lamps = [
 			alt: "Black and white shot of Walter (Fred MacMurray) looking worriedly over a messy desk with a bankers lamp in its center.",
 			src: "/assets/Movies/Double Indemnity (1944) [2].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 2,
@@ -185,7 +194,6 @@ export const lamps = [
 			alt: "Black and white shot of Walter (Fred MacMurray) sitting at a desk with a bankers lamp. He's very sweaty and holding a phone to his chest.",
 			src: "/assets/Movies/Double Indemnity (1944) [3].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
@@ -196,7 +204,6 @@ export const lamps = [
 			alt: "Van Helsing (Edward Van Sloan) lectures Renfield (Dwight Frye) next to a desk with a bankers lamp.",
 			src: "/assets/Movies/Dracula (1931) [1].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 1,
@@ -205,7 +212,6 @@ export const lamps = [
 			alt: "Two nurses look concerned at a figure just off-screen. The eyeline makes it look like they're looking at a bankers lamp on the desk beside them.",
 			src: "/assets/Movies/Dracula (1931) [2].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
@@ -216,7 +222,6 @@ export const lamps = [
 			alt: "JoAnne Galloway (Demi Moore) stands over a desk with a bankers lamp. Three men in military uniforms sit around in discussion.",
 			src: "/assets/Movies/A Few Good Men (1992) [1].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 1,
@@ -225,7 +230,6 @@ export const lamps = [
 			alt: "Cpt West (John M. Jackson) sits a desk looking at JoAnne. A green bankers lamp sits between them.",
 			src: "/assets/Movies/A Few Good Men (1992) [3].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 2,
@@ -234,7 +238,6 @@ export const lamps = [
 			alt: "Cpt West (John M. Jackson) stands over a desk with a green bankers lamp looking at two men in military uniforms.",
 			src: "/assets/Movies/A Few Good Men (1992) [7].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
@@ -245,7 +248,6 @@ export const lamps = [
 			alt: "Ray Kinsella (Kevin Costner) sits at a library desk looking at something off-screen. A green bankers lamp sits on a filing cabinet in the background.",
 			src: "/assets/Movies/Field of Dreams (1989) [1].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 1,
@@ -254,7 +256,6 @@ export const lamps = [
 			alt: "Ray Kinsella (Kevin Costner) sits in a busy library. Everyone sits at desks with green bankers lamps.",
 			src: "/assets/Movies/Field of Dreams (1989) [2].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		}, {
 			id: 2,
@@ -263,7 +264,6 @@ export const lamps = [
 			alt: "Ray Kinsella (Kevin Costner) sits pondering at a cluttered desk lit by a green bankers lamp.",
 			src: "/assets/Movies/Field of Dreams (1989) [3].png",
             medium: "movie",
-			
 			submittedBy: "Kat",
 		},
 
