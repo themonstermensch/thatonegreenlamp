@@ -628,24 +628,6 @@ export const lamps = [
 			
 			submittedBy: "Kat",
 		}, {
-			id: 6,
-			title: "Monsters University",
-			year: 2013,
-			alt: "Overhead shot of a crowd of monsters looking at a ricocheting scream canister. A red monster sits beside a brightly lit two-headed bankers lamp",
-			src: "/assets/Movies/Monsters University (2013)/Monsters University (2013) [7].png",
-            medium: "movie",
-			
-			submittedBy: "Kat",
-		}, {
-			id: 7,
-			title: "Monsters University",
-			year: 2013,
-			alt: "Point of view shot from a ricocheting scream canister. A red monster runs away beside a brightly lit two-headed bankers lamp",
-			src: "/assets/Movies/Monsters University (2013)/Monsters University (2013) [8].png",
-            medium: "movie",
-			
-			submittedBy: "Kat",
-		}, {
 			id: 8,
 			title: "Monsters University",
 			year: 2013,
@@ -1529,17 +1511,6 @@ export const lamps = [
 			year: 2015,
 			alt: "Overhead shot of Chat Noir running toward a crying, huddled Marinette beside a desk with two bankers lamps.",
 			src: "/assets/TV/Miraculous Tales of Ladybug and Chat Noir (2015) S06E18 Heartfixer [11].png",
-            medium: "tv",
-			season: 6,
-			episode: 18,
-			episodeTitle: "Heartfixer",
-			submittedBy: "Kat",
-		}, {
-			id: 5,
-			title: "Miraculous: Tales of Ladybug and Chat Noir",
-			year: 2015,
-			alt: "Overhead shot of Adrienne Agreste embracing an evilized Marinette in an empty lecture hall. Two bankers lamps sit in the background on a desk.",
-			src: "/assets/TV/Miraculous Tales of Ladybug and Chat Noir (2015) S06E18 Heartfixer [12].png",
             medium: "tv",
 			season: 6,
 			episode: 18,

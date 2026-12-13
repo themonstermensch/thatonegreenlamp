@@ -7,7 +7,8 @@
     width: 90%;
     background-color: rgba(0, 0, 0, 0.95);
     border-radius: 4px;
-    padding-bottom: 3vh;
+    padding-bottom: min(3vh, 2vw);
+    height: min(85vh, 100vw);
 }
 
 .main-photo {
@@ -73,7 +74,7 @@
     font-weight: 500;
     margin: 0px;
     color: rgb(213, 122, 113);
-    font-size: clamp(12px, 2vw, 30px);
+    font-size: clamp(12px, 1.8vw, 30px);
     word-wrap: break-word;
 }
 
@@ -84,7 +85,7 @@
     margin: 0px;
     color: rgb(213, 122, 113);
     word-wrap: break-word;
-    font-size: clamp(12px, 2vw, 30px);
+    font-size: clamp(12px, 1.6vw, 30px);
     text-align: center;
 }
 
@@ -114,4 +115,17 @@
     font-size: 14px;
     font-style: italic;
     color: rgb(6, 46, 42);
+}
+
+#randButton {
+    position: absolute;
+    height: 90px;
+    width: 90px;
+    bottom: -1.5vh;
+    right: 27vw;
+    transform: rotate(-2deg);
+}
+
+.buttonAnchor {
+    position: relative;
 }

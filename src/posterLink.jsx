@@ -2,11 +2,13 @@ function PosterLink({poster, medium}) {
     let genID = Math.random().toString(16).slice(2);
 
     function handleClick() {
-        switch (medium) {
+        switch (poster.medium) {
             case "movie":
                 window.location.replace('/movies/'+poster.title+" ("+poster.year+")");
+                break
             case "game":
                 window.location.replace('/games/'+poster.title+" ("+poster.year+")");
+                break
             case "tv":
                 window.location.replace('/tv/'+poster.title+" ("+poster.year+")");
         }
