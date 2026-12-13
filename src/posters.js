@@ -295,7 +295,12 @@ export const allPosters = [
 
 
 
-
+		{
+			title: "Arrow",
+			year: 2012,
+			src: "https://artworks.thetvdb.com/banners/posters/257655-20.jpg",
+            medium: "tv",
+		}, 
 
 		{
 			title: "Baccano!",
@@ -336,6 +341,13 @@ export const allPosters = [
 			title: "Futurama",
 			year: 1999,
 			src: "https://artworks.thetvdb.com/banners/v4/series/73871/posters/64b1c55c0d72b.jpg",
+            medium: "tv",
+		},
+
+		{
+			title: "Garth Marenghi's Darkplace",
+			year: 2004,
+			src: "https://artworks.thetvdb.com/banners/posters/79554-4.jpg",
             medium: "tv",
 		},
 

@@ -45,6 +45,8 @@
     text-align: center;
     color: rgb(213, 122, 113);
     margin: 0px;
+    padding-left: 2vw;
+    padding-right: 2vw;
 }
 
 .informational-author {

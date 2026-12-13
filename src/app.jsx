@@ -14,10 +14,10 @@ import Web from "./web.jsx";
 
 import About from "./about.jsx";
 import AboutUs from "./aboutus.jsx";
-
 import Submit from "./submit.jsx";
 
 import LampNotFound from "./lampNotFound.jsx";
+import Leaderboard from "./Leaderboard.jsx"
 
 function App() {
     return (
@@ -43,6 +43,7 @@ function App() {
                     <Route path="/about" element={<About />} />
                     <Route path="/aboutus" element={<AboutUs />} />
                     <Route path="/submit" element={<Submit />} />
+                    <Route path="/leaderboard/" element={<Leaderboard />} />
                     <Route path="/all/" element={<PosterPage medium={"all"} />} />
                     <Route path="*" element={<LampNotFound />} />
                 </Routes>

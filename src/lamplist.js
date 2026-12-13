@@ -1110,6 +1110,53 @@ export const lamps = [
 
 		{
 			id: 0,
+			title: "Arrow",
+			year: 2012,
+			alt: "Judge Brackett (Serge Houde) presides over the judge's bench with an intense look. Beside him is a lit green bankers lamp.",
+			src: "/assets/TV/Arrow (2012) S01E12 [1].png",
+            medium: "tv",
+			season: 1,
+			episode: 12,
+			episodeTitle: "Vertigo",
+			submittedBy: "abemassry",
+		}, {
+			id: 1,
+			title: "Arrow",
+			year: 2012,
+			alt: "Thea Queen (Willa Holland) sits at the defendant's desk beside a standing attorney. Lit green bankers lamps sit in front of them.",
+			src: "/assets/TV/Arrow (2012) S01E12 [2].png",
+            medium: "tv",
+			season: 1,
+			episode: 12,
+			episodeTitle: "Vertigo",
+			submittedBy: "abemassry",
+		}, {
+			id: 2,
+			title: "Arrow",
+			year: 2012,
+			alt: "Establishing shot of a packed courtroom with lit green bankers lamps on each desk.",
+			src: "/assets/TV/Arrow (2012) S01E12 [3].png",
+            medium: "tv",
+			season: 1,
+			episode: 12,
+			episodeTitle: "Vertigo",
+			submittedBy: "abemassry",
+		}, {
+			id: 3,
+			title: "Arrow",
+			year: 2012,
+			alt: "Thea Queen (Willa Holland) sits at the defendant's desk with a legal pad beside two lit green bankers lamps. Oliver Queen (Stephen Amell) sits in the audience, watching her.",
+			src: "/assets/TV/Arrow (2012) S01E12 [4].png",
+            medium: "tv",
+			season: 1,
+			episode: 12,
+			episodeTitle: "Vertigo",
+			submittedBy: "abemassry",
+		},
+
+
+		{
+			id: 0,
 			title: "Baccano!",
 			year: 2007,
 			alt: "A close up shot of someone holding loose papers lit by a green bankers lamp.",
@@ -1383,6 +1430,19 @@ export const lamps = [
 			episodeTitle: "Bender Should Not Be Allowed on TV",
 			submittedBy: "Kat",
 		}, 
+
+		{
+			id: 0,
+			title: "Garth Marenghi's Darkplace",
+			year: 2004,
+			alt: "Garth Marenghi (Matthew Holness) reads from his own book in an office beside a green bankers lamp.",
+			src: "/assets/TV/Garth Marenghi's Darkplace (2004) S01E06 [1].png",
+            medium: "tv",
+			season: 1,
+			episode: 6,
+			episodeTitle: "The Creeping Moss from the Shores of Shuggoth",
+			submittedBy: "Kat",
+		},
 
 		{
 			id: 0,

@@ -1,0 +1,11 @@
+.leaderboard {
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    place-items: center;
+    justify-content: space-between;
+}
+
+.score {
+    margin: 20px;
+    
+}
