@@ -28,6 +28,13 @@ export const allPosters = [
 		},
 
 		{
+			title: "Chicken Run",
+			year: 2000,
+			src: "https://image.tmdb.org/t/p/original/sKr9uEqQ0NWQhb29XIJvpT43khk.jpg",
+            medium: "movie"
+		},
+
+		{
 			title: "The Color of Money",
 			year: 1986,
 			src: "https://image.tmdb.org/t/p/w1280/dVdnHmdQu3JtLAAksjTmTEF76gD.jpg",
@@ -94,6 +101,13 @@ export const allPosters = [
 			title: "Frankenstein",
 			year: 1931,
 			src: "https://image.tmdb.org/t/p/w1280/mu6wHwH0IwCCaEYtpqujuPJYat1.jpg",
+            medium: "movie"
+		},
+
+		{
+			title: "Ghostbusters",
+			year: 1984,
+			src: "https://image.tmdb.org/t/p/original/iFfQUhoKKZWKN6GNV0YsZ0FvW2Z.jpg",
             medium: "movie"
 		},
 		
@@ -178,6 +192,13 @@ export const allPosters = [
 			title: "Margin Call",
 			year: 2011,
 			src: "https://image.tmdb.org/t/p/w1280/xNXYXJ3XNC9o5wxDF2ImZ9b2es.jpg",
+            medium: "movie"
+		},
+
+		{
+			title: "Matilda",
+			year: 1996,
+			src: "https://image.tmdb.org/t/p/original/zOPJUgPrxOmhmpAA0rQsLt4aWnV.jpg",
             medium: "movie"
 		},
 

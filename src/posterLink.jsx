@@ -1,16 +1,28 @@
 function PosterLink({poster, medium}) {
     let genID = Math.random().toString(16).slice(2);
 
+    let link = ""
+    switch (poster.medium) {
+        case "movie":
+            link = '/movies/'+poster.title+" ("+poster.year+")";
+            break
+        case "game":
+            link = '/games/'+poster.title+" ("+poster.year+")";
+            break
+        case "tv":
+            link = '/tv/'+poster.title+" ("+poster.year+")";
+    }
+
     function handleClick() {
         switch (poster.medium) {
             case "movie":
-                window.location.replace('/movies/'+poster.title+" ("+poster.year+")");
+                window.location.href = '/movies/'+poster.title+" ("+poster.year+")";
                 break
             case "game":
-                window.location.replace('/games/'+poster.title+" ("+poster.year+")");
+                window.location.href = '/games/'+poster.title+" ("+poster.year+")";
                 break
             case "tv":
-                window.location.replace('/tv/'+poster.title+" ("+poster.year+")");
+                window.location.href = '/tv/'+poster.title+" ("+poster.year+")";
         }
     }
 
@@ -43,21 +55,22 @@ function PosterLink({poster, medium}) {
     }
 
         return (
-            <div className="posterContainer"
-                onClick={handleClick}
-                onMouseEnter={handleHover}
-                onMouseLeave={handleUnhover}>
-                    <img
-                    className="poster"
-                    id={"poster-"+genID} 
-                    src={poster.src} 
-                    alt={poster.title + " " + poster.year}
-                        />
-                    <div className="infoContainer" id={"infoCo-"+genID}>
-                        <p className="mediaTitle">{poster.title}</p>
-                        <p className="mediaYear">{"("+poster.year+")"}</p>
-                    </div>
-            </div>
+            <a href={link}>
+                <div className="posterContainer"
+                    onMouseEnter={handleHover}
+                    onMouseLeave={handleUnhover}>
+                        <img
+                        className="poster"
+                        id={"poster-"+genID} 
+                        src={poster.src}
+                        alt={poster.title + " " + poster.year}
+                            />
+                        <div className="infoContainer" id={"infoCo-"+genID}>
+                            <p className="mediaTitle">{poster.title}</p>
+                            <p className="mediaYear">{"("+poster.year+")"}</p>
+                        </div>
+                </div>
+            </a>
     );
     
 };

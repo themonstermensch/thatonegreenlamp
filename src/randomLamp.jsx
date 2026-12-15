@@ -17,8 +17,8 @@ function RandomLamp() {
         
         let prevNumArray = []
         /* reroll if number within storage */
-        let numberStorage = 30;
-        let sameMediaChecks = 15;
+        let numberStorage = 50;
+        let sameMediaChecks = 20;
         let sameMedia = false;
 
         let previousNums = localStorage.getItem("randomNums");
@@ -66,7 +66,7 @@ function RandomLamp() {
     function lampHover() {
       let randButton = document.getElementById("randButton")
       randButton.src = "./assets/litRandLamp.png"
-      randButton.style.transform = "rotate(-4deg)"
+      randButton.style.transform = "rotate(-6deg)"
     }
 
     function lampUnhover() {
@@ -93,7 +93,7 @@ function RandomLamp() {
             />
           </div>
           <div class="buttonAnchor">
-            <img id="randButton" src="./assets/unlitRandLamp.png" 
+            <img id="randButton" src="./assets/unlitRandLamp.png" alt="a lamp with 'show me a lamp!' written in the shade."
               onMouseEnter={lampHover}
               onMouseLeave={lampUnhover} 
               onClick={() => clickRandom()}

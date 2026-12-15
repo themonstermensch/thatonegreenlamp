@@ -48,21 +48,6 @@
     padding: 0px;
 }
 
-.showAllButton {
-    align-self: center;
-    font-family: "PT Serif Caption", serif;
-    font-weight: bold;
-    font-size: clamp(min(3vw, 3vh), 18px, min(7vw, 7vh));
-    margin-top: 3px;
-    margin-bottom: 3px;
-    text-decoration-line: underline;
-    color: rgb(27, 69, 63);
-}
-
-.showAllButton:hover {
-    cursor: default;
-}
-
 .poster-wrap {
     /* abemassry's solution */
     display: grid;
