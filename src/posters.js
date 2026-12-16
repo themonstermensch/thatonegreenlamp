@@ -493,6 +493,10 @@ export const allPosters = [
 
 
 
+
+
+
+
 		{
 			title: "Agent A: A Puzzle in Disguise",
 			year: 2019,
@@ -532,6 +536,13 @@ export const allPosters = [
 			title: "Gabriel Knight: Sins of the Father®",
 			year: 1993,
 			src: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FM%2FMV5BYmEwZGY3YzItOWZkZC00ZmJkLTllZmQtMzM2ODVlMjMyZTAxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg&f=1&nofb=1&ipt=44ce96f466992f384c5a27ab7a5c7d7ab1812153f0bace2b0a040d5a6b7cd423&ipo=images",
+            medium: "game",
+		},
+
+		{
+			title: "Half-Life",
+			year: 1998,
+			src: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic1.srcdn.com%2Fwordpress%2Fwp-content%2Fuploads%2F2023%2F05%2Fhalf-life-1-game-poster.jpg&f=1&nofb=1&ipt=de8c641c3f24675912d5da3bc838a7e4c7646a1c5e039aa6bef30e8047e9bd3b&ipo=images",
             medium: "game",
 		},
 
