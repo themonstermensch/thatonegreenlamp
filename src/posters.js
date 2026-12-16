@@ -28,6 +28,13 @@ export const allPosters = [
 		},
 
 		{
+			title: "Casino Royale",
+			year: 2006,
+			src: "https://image.tmdb.org/t/p/original/wmRTS3WrXRi8GJdpDae1NifYNwx.jpg",
+            medium: "movie"
+		},
+
+		{
 			title: "Chicken Run",
 			year: 2000,
 			src: "https://image.tmdb.org/t/p/original/sKr9uEqQ0NWQhb29XIJvpT43khk.jpg",
@@ -203,6 +210,13 @@ export const allPosters = [
 		},
 
 		{
+			title: "Megamind",
+			year: 2010,
+			src: "https://image.tmdb.org/t/p/original/kTY1dPaJJz6mWwlmxh0XVWFFW8p.jpg",
+            medium: "movie"
+		},
+
+		{
 			title: "Miller's Crossing",
 			year: 1990,
 			src: "https://media.themoviedb.org/t/p/w440_and_h660_face/mbFUr8hTOzrBCgAekAVRiXYgj2H.jpg",
@@ -241,6 +255,20 @@ export const allPosters = [
 			title: "The Parent Trap",
 			year: 1998,
 			src: "https://media.themoviedb.org/t/p/w440_and_h660_face/dNqgjqxHIdfsQRQL5XTujNfX9pj.jpg",
+            medium: "movie"
+		}, 
+
+		{
+			title: "The Princess and the Frog",
+			year: 2009,
+			src: "https://image.tmdb.org/t/p/original/kNjGorJrq26XPBpTcWtYorucOqb.jpg",
+            medium: "movie"
+		},
+
+		{
+			title: "Quantum of Solace",
+			year: 2008,
+			src: "https://image.tmdb.org/t/p/original/rMnBNb5AuzRGe3vS3W8I94wCzgN.jpg",
             medium: "movie"
 		},
 
