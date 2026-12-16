@@ -21,7 +21,7 @@
 }
 
 .navArrow {
-    font-size: 3vw;
+    font-size: max(3vw, 24px);
     text-align: center;
     background: none;
     color: rgb(27, 69, 63);
